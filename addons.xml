@@ -301,7 +301,29 @@
 			<icon>icon.png</icon>
 		</assets> 			
 	</extension>
-</addon><addon id="script.module.httpx"
+</addon><addon id="plugin.video.exploreorg" name="explore.org Live-Cams" version="2026.11.30" provider-name="zusatzmetall | IT(‘s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="de_DE">Live-Cams von explore.org auf Deutsch: Bären, Afrika, Ozean, Adler, Welpen und mehr</summary>
+    <description lang="de_DE">Inoffizieller Zugang zu den Live-Tierkameras von explore.org. Nach Themen sortiert, mit Symbolen, deutschen Namen und Beschreibungen sowie einer eingebauten Übersetzung der Cam-Titel und einem Tierlexikon mit Steckbriefen (Lebensraum, Größe, Nahrung, Wissenswertes). Dazu eine Zufalls-Cam und "Meine Reise": Cam für Cam mit der Fernbedienung entscheiden, wohin es weitergeht. Das Addon hostet keine Videos. Die Streams kommen von den öffentlichen YouTube-Kanälen von explore.org. Nicht mit explore.org verbunden.</description>
+    <summary lang="en_GB">explore.org live cams in German: bears, Africa, ocean, eagles, puppies and more</summary>
+    <description lang="en_GB">Unofficial front end for the explore.org live wildlife cams. Sorted by theme, with icons, German names, descriptions and a built-in title translation. Includes a random cam and "My journey" (pick where to go next with your remote). The add-on hosts no videos: streams come from explore.org's public YouTube channels and are played by the add-on itself. Not affiliated with explore.org.</description>
+    <disclaimer lang="de_DE">Dieses Addon ist inoffiziell und nicht mit explore.org verbunden. Es hostet oder verteilt keine Inhalte. Ermöglicht durch mr-evil1 @ IT(‘s) Possible</disclaimer>
+    <disclaimer lang="en_GB">This add-on is unofficial and not affiliated with explore.org. It does not host or distribute any content. Thanks to mr-evil1 from IT(‘s) Possible for making this possible</disclaimer>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
+<addon id="script.module.httpx"
        name="httpx"
        version="0.28.1.0"
        provider-name="encode42">
