@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.vavooto" name="Vavoo" version="2026.11.10" provider-name="mr-evil1,IT('s) Possible">
+<addon id="plugin.video.vavooto" name="Vavoo" version="2026.12.01" provider-name="Vavoo">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.22.0"/>
@@ -12,11 +12,11 @@
     <extension point="xbmc.addon.metadata">
         <platform>all</platform>
         <language>de</language>
-        <summary lang="de">Vavoo - Live TV, Filme und Serien</summary>
-        <summary lang="en">Vavoo - live TV, movies and series</summary>
-        <description lang="de">Eigenständige Vavoo-Oberfläche für Kodi 22 mit Live-TV, Filmen, Serien und Suche.</description>
-        <description lang="en">Standalone Vavoo interface for Kodi 22 with live TV, movies, series and search.</description>
-        <license>All rights reserved</license>
+        <summary lang="de">Vavoo - Live TV, Live Guide, Filme und Serien</summary>
+        <summary lang="en">Vavoo - live TV, guide, movies and series</summary>
+        <description lang="de">Eigenständige Vavoo-Oberfläche für Kodi 22 mit Live-TV, Live-Guide, Filmen, Serien und Suche.</description>
+        <description lang="en">Standalone Vavoo interface for Kodi 22 with live TV, guide, movies, series and search.</description>
+        <license>GPL-2.0-or-later</license>
         <website></website>
         <assets>
             <icon>icon.png</icon>
