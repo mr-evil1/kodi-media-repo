@@ -1,1 +1,23 @@
-
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.bubblebobble" name="Bubble Bobble" version="2026.10.23" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Bubble Bobble - Nachbau der Amiga-Version in Python</summary>
+    <summary lang="en_GB">Bubble Bobble - Python rebuild of the Amiga version</summary>
+    <description lang="de_DE">Nachbau des Amiga-Klassikers "Bubble Bobble" (Software Creations / Firebird 1987) für Kodi 21.3 und neuer. Alle 100 Level, Gegnerlisten, Luftströmungen, Grafiken und das Titelbild stammen aus der Amiga-Diskette; die Spielmechanik (Laufen, Springen, Blasen, Gegner einfangen, Früchte, EXTEND, Spezialblasen) ist in Python nachgebaut. Steuerung per Fernbedienung oder Tastatur.</description>
+    <description lang="en_GB">Rebuild of the Amiga classic "Bubble Bobble" (Software Creations / Firebird 1987) for Kodi 21.3 and newer. All 100 levels, enemy lists, air flows, graphics and the title picture come from the Amiga disk; the game mechanics (walking, jumping, bubbles, trapping enemies, fruit, EXTEND, special bubbles) are rebuilt in Python. Remote control or keyboard.</description>
+    <platform>all</platform>
+    <language>de</language>
+    <license>Fan project - game data and graphics (c) original authors, private use</license>
+    <news>Erste Version.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
