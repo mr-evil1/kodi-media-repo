@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<addon id="plugin.video.rtlplus" name="RTL+" version="2026.09.17" provider-name="mr-evil1">
+<addon id="plugin.video.rtlplus" name="RTL+" version="2026.12.03" provider-name="mr-evil1">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
-        <import addon="repository.kodi.expanded" version="1.0.0" optional="true"/>
-        <import addon="repository.kodinerds" optional="true"/>
 		<import addon="script.module.requests"/>
 		<import addon="inputstream.adaptive"/>
+        <import addon="repository.kodi.media" version="1.0.0" optional="true"/>
 		<import addon="script.module.inputstreamhelper"/>
 	</requires>
 	<extension point="xbmc.python.pluginsource" library="default.py">
@@ -23,6 +22,12 @@
 			<fanart>resources/media/fanart.jpg</fanart>
 		</assets>
 		<news>
+[B][COLOR red]Version (03.12.2026) - Erweiterung[/COLOR][/B]
+- Free/Gastbereich: Wiedergabe erneut möglich
+- Klare Meldung mit Sperrgrund bei Jugendschutz/Zeitfenster
+- Gast-Inhalte nach Serien gebündelt (Staffel-/Folgen-Ordner)
+- Free/Gastbereich: alle Bereiche (Filme, Serien, Nachrichten, Kids) und alle Seiten geladen
+
 [B][COLOR red]Version (17.09.2026) - Erweiterung[/COLOR][/B]
 - Fix Free Gastbereich (Änderung RTL)
 
