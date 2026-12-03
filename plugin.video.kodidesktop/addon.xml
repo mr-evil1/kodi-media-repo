@@ -1,1 +1,18 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.video.kodidesktop" version="2026.11.14" name="Kodi Desktop" provider-name="zusatzmetall | IT('s) Possible">
+ <requires>
+ <import addon="xbmc.python" version="3.0.1"/>
+ </requires>
+ <extension point="xbmc.python.pluginsource" library="addon.py"><provides>video</provides></extension>
+ <extension point="xbmc.service" library="service.py"/>
+ <extension point="xbmc.addon.metadata">
+ <summary lang="de_DE">Kodi Desktop</summary>
+ <description lang="de_DE">Es handelt sich um einen modernen, leeren Desktop, den ihr komplett selbst gestalten könnt. Ihr entscheidet, welche Kodi-Add-ons, Skripte oder Shortcuts als Symbole mit ihren Original-Icons dort landen. Mit integrierter Taskleiste, Startmenü und optionalem Autostart.</description>
+ <license>GPL-2.0-or-later</license>
+ <platform>all</platform>
+ <assets>
+ <icon>icon.png</icon>
+ <fanart>fanart.jpg</fanart>
+ </assets>
+ </extension>
+</addon>
