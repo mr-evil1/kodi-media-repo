@@ -1134,7 +1134,30 @@ Major Update:
  <fanart>fanart.jpg</fanart>
  </assets>
  </extension>
-</addon><addon id="plugin.video.stbplus" name="STB Plus TV" version="2026.03.22w" provider-name="mr-evil1">
+</addon><addon id="plugin.video.gluecksrad" name="Glücksrad" version="2026.10.22" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Glücksrad - das Worträtselspiel (Port der Amiga-Version)</summary>
+    <summary lang="en_GB">Wheel of Fortune style word puzzle game (port of the Amiga version)</summary>
+    <description lang="de_DE">Fast 1:1 Port des Amiga-Klassikers "Glücksrad" (GameTek 1987/1991) für Kodi 21.3 und neuer: 509 Worträtsel in 10 Kategorien, Rad mit Bankrott, Aussetzen und Extradreh, Vokale kaufen, 3 Runden plus Bonusrunde, 1 bis 3 Spieler und Computer-Mitspieler, Bestenliste. Grafiken, Rätsel und Sounds stammen aus dem Original.</description>
+    <description lang="en_GB">Close port of the Amiga classic "Glücksrad" (German Wheel of Fortune, GameTek 1987/1991) for Kodi 21.3 and newer: 509 puzzles in 10 categories, wheel with bankrupt, lose-a-turn and extra spin, buy vowels, 3 rounds plus bonus round, 1 to 3 players with computer opponents, high scores.</description>
+    <platform>all</platform>
+    <language>de</language>
+    <license>Fan project - game data and graphics (c) original authors, private use</license>
+    <news>Erste Version: Port der Amiga-Diskette nach Kodi.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+      <screenshot>fanart.jpg</screenshot>      
+    </assets>
+  </extension>
+</addon>
+<addon id="plugin.video.stbplus" name="STB Plus TV" version="2026.03.22w" provider-name="mr-evil1">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 		<import addon="script.module.requests" version="2.27.1"/>
