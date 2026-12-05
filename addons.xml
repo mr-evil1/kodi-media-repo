@@ -1445,6 +1445,28 @@ Key Features:
     <license>GPL-2.0-only</license>
   </extension>
 </addon>
+<addon id="plugin.video.livecams" name="Livecams" version="2026.12.05" provider-name="zusatzmetall | IT(‘s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="de_DE">Livecams auf Deutsch: Häfen, Schleusen, Elbe, Alpen, Storchennester und Safari</summary>
+    <description lang="de_DE">Live-Bilder aus Häfen und Schleusen (Kiel, Brunsbüttel, Hamburg, Warnemünde, Cuxhaven), von der Elbe, aus den Alpen und Skigebieten sowie von Storchennestern und Wasserlöchern in Afrika. Nach Themen sortiert, mit deutschen Beschreibungen und einer Zufalls-Cam. Gezeigt wird nur, was gerade wirklich live läuft. Das Addon hostet keine Videos, die Streams kommen von den öffentlichen YouTube-Kanälen der jeweiligen Betreiber.</description>
+    <summary lang="en_GB">Live cams in German: harbours, locks, Elbe, Alps, stork nests and safari</summary>
+    <description lang="en_GB">Live views of harbours and locks, the river Elbe, the Alps and ski resorts, stork nests and African waterholes. Sorted by theme with German descriptions and a random cam. Shows only streams that are live right now. The add-on hosts no videos; streams come from the operators' public YouTube channels.</description>
+    <disclaimer lang="de_DE">Inoffiziell und nicht mit den Kanalbetreibern verbunden. Das Addon hostet oder verteilt keine Inhalte.</disclaimer>
+    <disclaimer lang="en_GB">Unofficial and not affiliated with the channel operators. The add-on does not host or distribute any content.</disclaimer>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
 <addon id="plugin.program.itspossiblewizard" name="It('s)-Possible Wizard" version="2026.11.11" provider-name="mr-evil1,It('s)-Possible">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
