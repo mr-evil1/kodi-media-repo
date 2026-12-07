@@ -1,1 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.megastalker"
+       name="[COLOR silver][B]MegaStalker[/B][/COLOR]"
+       version="5.80"
+       provider-name="Kangool, IT('s) Possible Team">
 
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests"/>
+    </requires>
+
+    <extension point="xbmc.python.script" library="script.py">
+        <provides>executable video</provides>
+    </extension>
+
+    <extension point="xbmc.service" library="auto.py">
+        <provides>service</provides>
+    </extension>
+
+    <extension point="xbmc.addon.metadata">
+        <platform>all</platform>
+        <summary lang="de">Stalker-, M3U- und Xtream-Zugänge mit TV-Guide, Filmen, Serien und Suche</summary>
+        <summary lang="en">Stalker, M3U and Xtream accounts with TV guide, movies, series and search</summary>
+        <description lang="de">MegaStalker spielt Stalker-Portale (MAG), M3U-Playlists und Xtream-UI-Zugänge in einer eigenen Oberfläche ab – mit Hauptmenü, Coverflow und TV-Guide, ohne dass die Kodi-Oberfläche dazwischen aufblitzt.
+
+[B]TV[/B]
+- Fünf TV-Guide-Ansichten mit EPG (Portal, XMLTV oder EPGShare), Zeitzone wählbar
+- TV-Favoriten mit eigenen Ordnern und Unterordnern
+- Remember: Erinnerung an Sendungen, auf Wunsch mit Umschalten
+- Laufende Sendung direkt aus dem Guide suchen
+
+[B]Filme und Serien[/B]
+- Coverflow in drei Stilen, Genres ein- und ausblenden, Kindersicherung
+- Folgen-Dialog mit Staffelleiste; Titel, Beschreibung, Bild, Regie, Drehbuch und Gaststars jeder Folge von TMDB (sonst vom Portal)
+- Fehlende Film-Infos (Dauer, Darsteller, Regie, Cover, Beschreibung) von TMDB ergänzt
+- Intro, Rückblick und Abspann überspringen, Taste „Nächste Folge“ im Abspann
+- Weiterschauen, Neu hinzugefügt, Downloads mit Warteschlange
+
+[B]Suche und Datenbank[/B]
+- Suche in TV, Filmen und Serien gleichzeitig – in den Datenbanken aller Zugänge, mit Knöpfen je Portal
+- Eigene Datenbank je Portal (schnell, offline durchsuchbar), Aktualisierung im Hintergrund
+- Einlesen fortsetzen und Auswahl der Kategorien jederzeit ändern
+
+[B]Einrichtung[/B]
+- Einrichtungsassistent: Zugänge lokal oder als Server-Datei, Prüfung des Zugangs, EPG, Zeitzone, Genres
+- Beim Wechsel auf ein anderes Portal Abfrage, was angezeigt und geladen wird
+- Sicherung und Wiederherstellung von Zugängen, Filtern, Favoriten und Einstellungen
+- Ausführliche Hilfe (PDF) mit Bildern aller Fenster</description>
+        <description lang="en">MegaStalker plays Stalker portals (MAG), M3U playlists and Xtream UI accounts in its own interface – main menu, coverflow and TV guide, without the Kodi interface flashing in between.
+
+- TV guide (five views) with EPG from the portal, XMLTV or EPGShare; TV favourites with folders; reminders
+- Movies and series in a coverflow; episode details (title, plot, image, director, writers, guest stars) from TMDB
+- Skip intro, recap and credits, „next episode“ button; continue watching; recently added; downloads with queue
+- Search TV, movies and series at once across the databases of all accounts, filter by portal
+- One database per portal with background updates; setup wizard; backup and restore</description>
+        <disclaimer lang="de">Das Addon enthält keine Inhalte. Du brauchst eigene, gültige Zugänge.</disclaimer>
+        <disclaimer lang="en">This addon provides no content. You need your own valid accounts.</disclaimer>
+        <license>MIT</license>
+        <language>de</language>
+        <forum></forum>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+            <fanart>resources/fanart2.jpg</fanart>
+            <fanart>resources/fanart3.jpg</fanart>
+            <screenshot>resources/screenshots/screenshot1.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot2.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot3.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot4.jpg</screenshot>
+            <screenshot>resources/screenshots/screenshot5.jpg</screenshot>
+        </assets>
+    </extension>
+
+</addon>
