@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="plugin.video.vav" name="VAVOO Live 2" version="2026.09.02.1" provider-name="mr-evil1">
+<addon id="plugin.video.vav" name="VAVOO Live 2" version="2026.12.10" provider-name="mr-evil1">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 		<import addon="script.module.requests"/>
@@ -10,7 +10,7 @@
 	<extension point="xbmc.addon.metadata">
 		<summary lang="de">VAVOO Live-TV Streams</summary>
 		<summary lang="en">VAVOO Live TV Streams</summary>
-		<description lang="de">Streamt Live-TV-Kanäle via VAVOO (mediahubmx API).</description>
+		<description lang="de">Streamt Live-TV-Kanaele und erzeugt M3U-Listen mit EPG.</description>
 		<description lang="en">Stream live TV channels via VAVOO (mediahubmx API).</description>
 		<platform>all</platform>
 		<assets>
