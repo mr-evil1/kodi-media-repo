@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.kodiset" name="Kodiset" version="2027.01.02" provider-name="zusatzmetall | IT('s) Possible">
+    <requires>
+        <import addon="xbmc.python" version="3.0.1"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de_DE">Aufräumen, beschleunigen, Geheimfächer öffnen</summary>
+        <summary lang="en_GB">Aufräumen, beschleunigen, Geheimfächer öffnen</summary>
+        <description lang="de_DE">Kodiset sichert dein Build, räumt Kodi mit einem Klick auf, stellt Puffer und Netzwerk passend zum Gerät ein und zeigt auch die gut versteckten Einstellungen.</description>
+        <description lang="en_GB">Kodiset räumt Kodi mit einem Klick auf, stellt Puffer und Netzwerk passend zum Gerät ein und zeigt auch die gut versteckten Einstellungen.</description>
+        <platform>all</platform>
+        <news>2027.01.02 - Build sichern, weitergeben und zurückspielen</news>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
