@@ -1,1 +1,23 @@
-
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.filmsammlung" name="Filmsammlung" version="2027.01.02" provider-name="zusatzmetall | IT('s) Possible">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+    <import addon="script.module.inputstreamhelper" version="0.4.2"/>
+    <import addon="script.module.requests" version="2.31.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="dienst.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="de_DE">Lange Spielfilme aus YouTube-Kanälen</summary>
+    <summary lang="en_GB">Lange Spielfilme aus YouTube-Kanälen</summary>
+    <description lang="de_DE">Wiedergabe mit dem eingebauten SendToKodi von firsttris (MIT-Lizenz). Sammelt lange Filme aus YouTube-Kanälen, fasst Doppelte zusammen und holt Infos von TMDB. Kanäle und Genres lassen sich einzeln abschalten. </description>
+    <description lang="en_GB">Wiedergabe mit dem eingebauten SendToKodi von firsttris (MIT-Lizenz). Sammelt lange Filme aus YouTube-Kanälen, fasst Doppelte zusammen und holt Infos von TMDB. Kanäle und Genres lassen sich einzeln abschalten. </description>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/media/icon.png</icon>
+      <fanart>resources/media/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
